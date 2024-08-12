@@ -85,7 +85,7 @@ Represents a system setting.
 
 ### `events`
 Fetches a list of events.
-**Arguments**:
+**Arguments:**
 - `id: [Int!]` (optional) - List of event IDs to filter events.
 - `umbrellaID: [Int!]` (optional) - Filter events by umbrella ID.
 - `label: [String!]` (optional) - List of labels to filter events.
@@ -236,43 +236,43 @@ Updates a building's details.
 
 ### `deleteBuilding`
 Deletes a list of buildings. *Note: This also deletes all rooms in the buildings*
-#### Arguments:
+**Arguments:**
 - `id: [Int!]!` - IDs of buildings
 
 ### `addRoom`
 Adds a new room.
-#### Arguments:
+**Arguments:**
 - `room: NewRoom!` - Details of the new room.
 
 ### `updateRoom`
 Updates a room's details.
-#### Arguments:
+**Arguments:**
 - `room: NewRoom!` - Details of the updated room.
 
 ### `deleteRoom`
 Deletes a room in a building.
-#### Arguments:
+**Arguments:**
 - `number: [String!]!` - List of room numbers
 - `buildingID: Int!` - ID of building
 
 ### `addLabel`
 Adds a new label.
-#### Arguments:
+**Arguments:**
 - `label: NewLabel!` - Details of the new label.
 
 ### `updateLabel`
 Updates a label's details.
-#### Arguments:
+**Arguments:**
 - `label: NewLabel!` - Details of the updated new label.
 
 ### `deleteLabel`
 Deletes a list of labels.
-#### Arguments:
+**Arguments:**
 - `name: [String!]!` - Names of labels
 
 ### `addEventAssignmentForTutor`
 Assigns a user to an event as tutor.
-#### Arguments:
+**Arguments:**
 - `assignment: EventToUserAssignment!` - Event, User, Room pair
 #### Example:
 ```graphql
@@ -290,35 +290,35 @@ mutation {
 
 ### `deleteEventAssignmentForTutor`
 Unassigns a user from an event as tutor.
-#### Arguments:
+**Arguments:**
 - `assignment: EventToUserAssignment!` - Event, User, Room pair
 
 ### `addTutorAvailabilityForEvent`
 Marks user as available for an event as tutor.
-#### Arguments:
+**Arguments:**
 - `availability: NewUserToEventAvailability!` - User, Event pair
 
 ### `deleteTutorAvailabilityForEvent`
 Unmarks user as available for an event as tutor.
-#### Arguments:
+**Arguments:**
 - `availability: NewUserToEventAvailability!` - User, Event pair
 
 ### `addRoomAvailabilityForEvent`
 Marks room as available for an event
-#### Arguments:
+**Arguments:**
 - `availability: RoomToEventAvailability!` - Room, Event pair
 
 ### `deleteRoomAvailabilityForEvent`
 Unmarks room as available for an event
-#### Arguments:
+**Arguments:**
 - `availability: RoomToEventAvailability!` - Room, Event pair
 
 ### `addStudentRegistrationForEvent`
 Registers a user to an event.
-#### Arguments:
+**Arguments:**
 - `registration: UserToEventRegistration!` - User, Event, Room pair
 
 ### `deleteStudentRegistrationForEvent`
 Unregisters a user from an event.
-#### Arguments:
+**Arguments:**
 - `registration: UserToEventRegistration!` - User, Event, Room pair
