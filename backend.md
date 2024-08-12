@@ -1,0 +1,1 @@
+The Backend is written in Go with gqlgen, a GraphQL code generator and sits on a postgres database. The database connection happens via the `bun` ORM.
