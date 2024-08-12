@@ -85,7 +85,7 @@ Represents a system setting.
 
 ### `events`
 Fetches a list of events.
-#### Arguments:
+**Arguments**:
 - `id: [Int!]` (optional) - List of event IDs to filter events.
 - `umbrellaID: [Int!]` (optional) - Filter events by umbrella ID.
 - `label: [String!]` (optional) - List of labels to filter events.
@@ -132,36 +132,36 @@ query {
 
 ### `umbrellas`
 Fetches a list of umbrella events.
-#### Arguments:
+**Arguments:**
 - `id: [Int!]` (optional) - List of umbrella event IDs.
 - `onlyFuture: Boolean` (optional) - Filter to only future umbrella events.
 
 ### `buildings`
 Fetches a list of buildings.
-#### Arguments:
+**Arguments:**
 - `id: [Int!]` (optional) - List of building IDs to filter buildings.
 
 ### `rooms`
 Fetches a list of rooms.
-#### Arguments:
+**Arguments:**
 - `number: [String!]` (optional) - List of room numbers to filter rooms.
 - `buildingID: Int!` - Building ID to filter rooms.
 
 ### `labels`
 Fetches a list of labels.
-#### Arguments:
+**Arguments:**
 - `name: [String!]` (optional) - List of label names to filter labels.
 - `kind: [LabelKind!]` (optional) - List of label kinds to filter labels.
 
 ### `settings`
 Fetches a list of system settings.
-#### Arguments:
+**Arguments:**
 - `key: [String!]` (optional) - List of setting keys to filter.
 - `type: [ScalarType!]` (optional) - List of setting types to filter.
 
 ### `users`
 Fetches a list of users.
-#### Arguments:
+**Arguments:**
 - `mail: [String!]` (optional) - List of user emails to filter.
 
 ## Mutations
@@ -172,22 +172,22 @@ Fetches a list of users.
 
 ### `addUser`
 Adds a new user.
-#### Arguments:
+**Arguments:**
 - `user: NewUser!` - Details of the new user.
 
 ### `updateUser`
 Updates the information of a user.
-#### Arguments:
+**Arguments:**
 - `user: NewUser!` - Details of the user.
 
 ### `deleteUser`
 Deletes a user.
-#### Arguments:
+**Arguments:**
 - `mail: [String!]!` - E-Mail adresses of the user(s) to delete.
 
 ### `addTutor`
 Combines the creation of a user and setting initial availabilitys.
-#### Arguments:
+**Arguments:**
 - `tutor: NewUser!` - Details of the new user.
 - `availability: UserToEventAvailability` - Pair of tutor mail and event ids.
 #### Example:
@@ -209,28 +209,28 @@ mutation {
 
 ### `addEvent`
 Adds a new event.
-#### Arguments:
+**Arguments:**
 - `event: NewEvent!` - Details of the new event.
 
 ### `updateEvent`
 Updates an event's details.
-#### Arguments:
+**Arguments:**
 - `id: Int!` - ID of the event.
 - `event: NewEvent!` - Updated details of the event.
 
 ### `deleteEvent`
 Deletes a list of events. *Note: deleting an umbrella event will delete all events assigned to it*
-#### Arguments:
+**Arguments:**
 - `id: [Int!]!` - IDs of the event
 
 ### `addBuilding`
 Adds a new building.
-#### Arguments:
+**Arguments:**
 - `building: NewBuilding!` - Details of the new building.
 
 ### `updateBuilding`
 Updates a building's details.
-#### Arguments:
+**Arguments:**
 - `id: Int!` - ID of the building.
 - `building: NewBuilding!` - Updated details of the building.
 
